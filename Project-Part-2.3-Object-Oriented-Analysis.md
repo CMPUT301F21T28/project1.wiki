@@ -1,4 +1,4 @@
-![CRC Cards V1](https://www.dropbox.com/s/5buzikc8jnl0x9k/P2_3_CRC_V1.png?dl=0)
+[[images/P2_3_CRC_V1.png]]
 
 CRC Cards Json
 ```
