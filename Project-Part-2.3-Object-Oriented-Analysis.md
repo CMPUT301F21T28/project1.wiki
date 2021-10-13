@@ -51,6 +51,19 @@ CRC Cards Json
     "collaborators": [
       "Habit"
     ]
+  },
+  {
+    "name": "HabitList",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Container for Habits"
+    ],
+    "collaborators": [
+      "Habit",
+      "User"
+    ]
   }
 ]
 ```
