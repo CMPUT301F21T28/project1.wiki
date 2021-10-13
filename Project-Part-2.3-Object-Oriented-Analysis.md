@@ -1,4 +1,4 @@
-[[images/P2_3_CRC_V1.png]]
+[[images/P2_3_CRC_V2.png]]
 
 CRC Cards Json
 ```
